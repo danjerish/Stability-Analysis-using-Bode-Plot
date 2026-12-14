@@ -20,6 +20,7 @@ Computer with MATLAB software
 	Also determine the stability.
 
 ## Program: 
+```
 num = 1<br>
 den = [0.05 0.6 1 0]<br>
 sys = tf(num, den)<br>
@@ -33,6 +34,7 @@ elseif (Wpc == Wgc)<br>
 else<br>
     disp('unstable')<br>
 end<br>
+```
 
 
 ## Output:
